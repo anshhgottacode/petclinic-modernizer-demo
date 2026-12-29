@@ -80,7 +80,7 @@ class OwnerControllerTests {
 		george.addPet(max);
 		max.setId(1);
 		return george;
-	};
+	}
 
 	@BeforeEach
 	void setup() {
@@ -204,7 +204,7 @@ class OwnerControllerTests {
 					public boolean matches(Object item) {
 						@SuppressWarnings("unchecked")
 						List<Pet> pets = (List<Pet>) item;
-						Pet pet = pets.get(0);
+						Pet pet = pets.getFirst();
 						if (pet.getVisits().isEmpty()) {
 							return false;
 						}
